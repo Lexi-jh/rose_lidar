@@ -1,0 +1,6 @@
+srv/Capture.idl
+srv/Capture.srv
+srv/DeleteName.idl
+srv/DeleteName.srv
+srv/DownloadName.idl
+srv/DownloadName.srv
