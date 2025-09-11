@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from gantry_lidar_interfaces/srv/BagStart.srv
+// generated code does not contain a copyright notice
+
+
+module gantry_lidar_interfaces {
+  module srv {
+    struct BagStart_Request {
+      @verbatim (language="comment", text=
+        "location where bag should be saved")
+      string uri;
+    };
+    struct BagStart_Response {
+      uint8 structure_needs_at_least_one_member;
+    };
+  };
+};

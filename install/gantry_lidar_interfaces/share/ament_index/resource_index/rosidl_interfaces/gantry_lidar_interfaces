@@ -1,3 +1,5 @@
+srv/BagStart.idl
+srv/BagStart.srv
 srv/Capture.idl
 srv/Capture.srv
 srv/DeleteName.idl

@@ -28,6 +28,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
  "srv/Capture.srv"
  "srv/DeleteName.srv"
  "srv/DownloadName.srv"
+ "srv/BagStart.srv"
 )
 ament_export_dependencies(rosidl_default_runtime)
 ament_package()
