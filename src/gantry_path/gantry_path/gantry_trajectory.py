@@ -26,7 +26,10 @@ class GantryTrajectory(Node):
             pose.header.frame_id="map"
             pose.pose.position.x = float(point["position_x"])
             pose.pose.position.y = float(point["position_y"])
-            pose.pose.position.z = 0       
+            pose.pose.position.z = 0  
+            pose.pose.orientation.x = 0
+            pose.pose.orientation.y = 0
+            pose.pose.orientation.z = 0
             pose.pose.orientation.w = 1.0
 
             sec = int(point["time"])
