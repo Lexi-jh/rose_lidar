@@ -20,6 +20,7 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'gantry_command=gantry_path.gantry_command:main'
         ],
     },
 )
